@@ -32,6 +32,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     updateSectionCache();
 
+    window.addEventListener('load', updateSectionCache, { passive: true });
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(updateSectionCache);
+    }
+
     let resizeTimer = null;
     window.addEventListener('resize', () => {
         clearTimeout(resizeTimer);

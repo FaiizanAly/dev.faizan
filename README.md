@@ -66,7 +66,7 @@ Engineered from scratch with pure semantic HTML5, modern CSS3, and vanilla JavaS
 🏠 Hero          →  Identity · Animated typewriter roles · CTAs · Password-protected CV
 👤 About Me      →  MCA background (MJPRU) · Python & AI focus · Orbital animation card
 🛠️ Skills        →  Languages, Technologies, Tools, and Soft Skills
-📁 Projects      →  8 Featured projects (including Machzeta) + 5 secondary project chips
+📁 Projects      →  9 Featured projects (including Milk Tracker & Machzeta) + 5 secondary project chips
 🎓 Experience    →  RabTech Academy · Cognifyz · CodSoft · OctaNet · MCA & BCA
 🏆 Certs         →  AWS Academy, Tata, Microsoft, and Coursera credentials
 📊 GitHub Stats  →  Repository statistics · Top languages · Streak counter
@@ -79,7 +79,9 @@ Engineered from scratch with pure semantic HTML5, modern CSS3, and vanilla JavaS
 
 - **Programming Languages**: Python, Java, JavaScript, SQL
 - **Technologies**: HTML5, CSS3, Backend Development, Responsive Web Design, AI Automation
-- **Tools**: Git, GitHub, Figma, VS Code, IntelliJ IDEA, Adobe Photoshop
+- **Core Concepts**: OOP, DBMS
+- **Tools & Databases**: Git, GitHub, Figma, VS Code, PyCharm, MySQL, IntelliJ IDEA, Adobe Photoshop
+- **AI Tools**: ChatGPT, Gemini, Claude
 - **Soft Skills**: Problem Solving, Communication, Teamwork, Adaptability
 
 ---
@@ -88,6 +90,7 @@ Engineered from scratch with pure semantic HTML5, modern CSS3, and vanilla JavaS
 
 | Project | Type | Tech Stack | Status / Link |
 |---|---|---|---|
+| **Milk Tracker** | Offline-First Android Delivery & Billing App | JavaScript, Capacitor, HTML5, CSS3, LocalStorage | [GitHub](https://github.com/FaiizanAly/milk-tracker-android) |
 | **AlyxFiles** | Privacy-First PDF & Image Tools | JavaScript, HTML5, CSS3, PDF-Lib, Canvas API | [Live Demo](https://alyxfiles.vercel.app/) · [GitHub](https://github.com/FaiizanAly/alyxfiles-Privacy-Focused-PDF-Image-Tools) |
 | **YouTube Shorts Blocker** | Distraction-Free Extension | JavaScript, CSS3, Chrome API, Manifest V3 | [GitHub](https://github.com/FaiizanAly/youtube-shorts-blocker) |
 | **Faizan Enterprises EV** | EV Dealership & Mobility Platform | HTML5, CSS3, JavaScript, Responsive UI | [Live Demo](https://faizanenterprises.vercel.app/) · [GitHub](https://github.com/FaiizanAly/faizan-enterprises-ev) |
